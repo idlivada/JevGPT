@@ -4,6 +4,8 @@
 
 # JevGPT
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 *Autoregressive text, written by a model that doesn't write.*
 
 For years we've inappropriately pointed billion-parameter autoregressive transformers meant to write sequences of words at problems that are really multiple choice. 
@@ -168,3 +170,7 @@ npm run build
 Edit [`data/vocab.json`](data/vocab.json). Words are space-separated per group. A group can hold at most 255 words, and a word may appear in more than one group (its probabilities are summed). `npm test` checks the limits.
 
 Remember that every request sends the whole vocabulary, so a bigger vocabulary means more tokens, and more cost, per word.
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE).
